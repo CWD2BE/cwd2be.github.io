@@ -1,0 +1,8 @@
+body {
+  font-family: sans-serif;
+  padding: 2rem;
+}
+#videoFeed video {
+  max-width: 100%;
+  margin-bottom: 1rem;
+}
