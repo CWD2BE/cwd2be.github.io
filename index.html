@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VidShare</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>VidShare</h1>
+  <form id="uploadForm">
+    <input type="file" id="videoFile" accept="video/*" required />
+    <input type="text" id="caption" placeholder="Enter caption" required />
+    <button type="submit">Upload</button>
+  </form>
+  <div id="videoFeed"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
